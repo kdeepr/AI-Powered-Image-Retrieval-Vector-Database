@@ -1,0 +1,8 @@
+torch
+torchvision
+streamlit
+faiss-cpu
+Pillow
+numpy
+tqdm
+requests
