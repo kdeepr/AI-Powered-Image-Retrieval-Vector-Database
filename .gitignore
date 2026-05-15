@@ -1,0 +1,10 @@
+caltech101/
+weights/
+data/
+logs/
+.DS_Store
+__pycache__/
+*.pyc
+*.pth
+*.bin
+*.pickle
