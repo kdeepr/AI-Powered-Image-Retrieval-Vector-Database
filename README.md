@@ -1,5 +1,10 @@
 # AI-Powered Image Retrieval Using Vector Databases
 
+![Python](https://img.shields.io/badge/Python-3.8+-blue)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.0-orange)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.0-red)
+![FAISS](https://img.shields.io/badge/FAISS-Vector%20DB-green)
+
 ![App Demo](web-app.png)
 
 ---
