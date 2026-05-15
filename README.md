@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 Overview
+## Overview
 A content-based image retrieval system that uses deep learning and vector 
 similarity search to find visually similar images. Upload any image and the 
 system retrieves the most similar images from a pre-indexed collection of 
@@ -12,17 +12,15 @@ system retrieves the most similar images from a pre-indexed collection of
 
 ---
 
-## ✨ Features
-- 🔍 Upload any image and retrieve visually similar results instantly
-- 🧠 Fine-tuned ResNet18 model for 128-dimensional feature embeddings
-- ⚡ FAISS vector database for millisecond similarity search
-- 🎛️ Interactive Streamlit web interface with adjustable settings
-- 🗂️ 101 image categories from the Caltech-101 dataset
-- 💻 GPU-accelerated inference (auto-detected, falls back to CPU)
+## Features
+- Upload any image and retrieve visually similar results instantly
+- Fine-tuned ResNet18 model for 128-dimensional feature embeddings
+- FAISS vector database for millisecond similarity search
+- Interactive Streamlit web interface with adjustable settings
+- 101 image categories from the Caltech-101 dataset
+- GPU-accelerated inference (auto-detected, falls back to CPU)
 
 ---
-
-## 🏗️ Architecture
 
 ## 🏗️ Architecture
 
@@ -44,9 +42,7 @@ system retrieves the most similar images from a pre-indexed collection of
 - **Similarity Metric:** Cosine similarity via normalized embeddings
 - **Vector Database:** FAISS IndexFlatIP (Inner Product)
 
----
 
-## 📁 Project Structure
 
 ## 📁 Project Structure
 
@@ -70,9 +66,8 @@ AI-Powered-Image-Retrieval-Vector-Database/
 
 
 
----
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 ```bash
@@ -101,7 +96,7 @@ streamlit run app.py
 
 ---
 
-## 🖥️ App Features
+## App Features
 
 | Feature | Description |
 |---|---|
@@ -114,7 +109,7 @@ streamlit run app.py
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 | Component | Technology |
 |---|---|
 | Deep Learning | PyTorch, TorchVision |
@@ -126,7 +121,7 @@ streamlit run app.py
 
 ---
 
-## 📊 Performance
+## Performance
 - **Index Size:** 2,020 images across 101 categories
 - **Embedding Dimension:** 128
 - **Search Speed:** Millisecond-level similarity search via FAISS
@@ -135,7 +130,7 @@ streamlit run app.py
 
 ---
 
-## 🔧 How It Works
+## How It Works
 
 1. **Feature Extraction** — ResNet18 backbone extracts 512-dim features, 
    projected to 128-dim normalized embeddings
