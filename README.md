@@ -24,11 +24,18 @@ system retrieves the most similar images from a pre-indexed collection of
 
 ## 🏗️ Architecture
 
-Query Image → ResNet18 Feature Extractor → 128-dim Embedding
-↓
-FAISS Inner Product Search
-↓
-Top-K Similar Images + Scores
+## 🏗️ Architecture
+
+**Query Image** → **ResNet18 Feature Extractor** → **128-dim Embedding** → **FAISS Inner Product Search** → **Top-K Similar Images + Scores**
+
+| Step | Component | Detail |
+|---|---|---|
+| 1 | Input | Upload any JPG/PNG image |
+| 2 | Preprocessing | Resize 128×128, Normalize (ImageNet stats) |
+| 3 | Feature Extraction | ResNet18 backbone → 512-dim features |
+| 4 | Embedding | Linear projection → 128-dim normalized vector |
+| 5 | Vector Search | FAISS IndexFlatIP cosine similarity |
+| 6 | Output | Top-K similar images with scores |
 
 ### Model Design
 - **Backbone:** ResNet18 (pretrained on ImageNet)
@@ -41,24 +48,25 @@ Top-K Similar Images + Scores
 
 ## 📁 Project Structure
 
-├── app.py                          # Main Streamlit application
-├── precompute.sh                   # Feature extraction pipeline script
-├── train_val.json                  # Dataset metadata
+## 📁 Project Structure
+
+```
+AI-Powered-Image-Retrieval-Vector-Database/
+├── app.py                              # Main Streamlit application
+├── precompute.sh                       # Feature extraction pipeline
+├── train_val.json                      # Dataset metadata
+├── web-app.png                         # App demo screenshot
 ├── src/
-│   ├── init.py
-│   └── model.py                   # ResNet18 transfer learning model
-├── utils/
-│   ├── init.py
-│   ├── image_utils.py             # Image preprocessing & feature extraction
-│   ├── faiss_utils.py             # FAISS index build/load/search
-│   ├── display_utils.py           # Streamlit results display
-│   ├── data_utils.py              # Data loading utilities
-│   └── precompute_features.py     # Gallery feature precomputation
-├── weights/
-│   └── model.pth                  # Trained model weights
-└── data/
-├── faiss_index.bin            # FAISS vector index
-└── features_paths.json        # Image paths with metadata
+│   ├── __init__.py
+│   └── model.py                        # ResNet18 transfer learning model
+└── utils/
+    ├── __init__.py
+    ├── image_utils.py                  # Image preprocessing & feature extraction
+    ├── faiss_utils.py                  # FAISS index build/load/search
+    ├── display_utils.py                # Streamlit results display
+    ├── data_utils.py                   # Data loading utilities
+    └── precompute_features.py          # Gallery feature precomputation
+```
 
 
 
